@@ -36,8 +36,8 @@ Not included (by design): platform/UAS role, SIP over WebSocket, GB 35114 levels
 
 ```toml
 [dependencies]
-gb28181-rs = "0.14"
-# git alternative: gb28181-rs = { git = "https://github.com/mickeyzzc/gb28181-rs.git", tag = "v0.14.1" }
+gb28181-rs = "0.15"
+# git alternative: gb28181-rs = { git = "https://github.com/mickeyzzc/gb28181-rs.git", tag = "v0.15.0" }
 ```
 
 The crate is transport- and storage-agnostic. Your host injects two seams:
@@ -210,11 +210,11 @@ cargo run --example manscdp_demo
 
 ## Development
 
-This project follows strict **TDD** — see [CONTRIBUTING.md](CONTRIBUTING.md). CI enforces `rustfmt`, `clippy -D warnings` (which also compiles the examples), and the full test suite (259 tests); `main` is protected (PR-only merges, CI required).
+This project follows strict **TDD** — see [CONTRIBUTING.md](CONTRIBUTING.md). CI enforces `rustfmt`, `clippy -D warnings` (which also compiles the examples), and the full test suite; `main` is protected (PR-only merges, CI required).
 
 ## Status
 
-v0.6.0 — API surfaces (`FrameSource`, `RecordingSource`, config) are settling but not yet frozen. Production-tested daily at [Mi-Bee Studio](https://github.com/Mi-Bee-Studio) against the MiBee NVR GB28181 platform.
+v0.15.0 — API surfaces (`FrameSource`, `RecordingSource`, config) are settling but not yet frozen. Production-tested daily at [Mi-Bee Studio](https://github.com/Mi-Bee-Studio) against the MiBee NVR GB28181 platform.
 
 ## License
 
